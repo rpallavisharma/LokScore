@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>LokScore — A closer look at leadership</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="LokScore home"><span class="brand-mark">L<span>·</span></span><span>lok<span>score</span></span></a>
+    <nav aria-label="Main navigation"><a class="nav-active" href="#explore">Explore leaders</a><a href="#how-it-works">How it works</a></nav>
+    <span class="prototype-tag"><span></span> PROTOTYPE</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A MORE INFORMED INDIA</div>
+        <h1>Better leadership<br>starts with <em>you.</em></h1>
+        <p>From the national stage to your neighbourhood, explore leadership at every level and make your voice count.</p>
+        <a class="button button-dark" href="#explore">Explore leaders <span aria-hidden="true">↗</span></a>
+        <div class="hero-footnote"><span class="sparkle">✳</span> A little accountability goes a long way.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="art-label"><span>THE POWER OF</span><strong>US</strong><small>Our voices. Our future.</small></div>
+        <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span>
+        <div class="art-stamp">EVERY VOICE<br>MATTERS <span>↗</span></div>
+      </div>
+    </section>
+
+    <div class="notice"><span aria-hidden="true">✦</span><p><strong>A prototype, not a public record.</strong> Profiles and existing scores are fictional examples. Your ratings stay in this browser.</p></div>
+
+    <section class="explore section-wrap" id="explore">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> GET TO KNOW YOUR LEADERS</div><h2>Leadership, <em>closer to home.</em></h2><p>Explore example profiles across the levels of government.</p></div>
+        <div class="heading-note">A LITTLE MORE<br><strong>IN THE KNOW <span>↗</span></strong></div>
+      </div>
+      <div class="filters">
+        <label class="search-field"><span aria-hidden="true">⌕</span><span class="sr-only">Search profiles</span><input id="search" type="search" placeholder="Search name, role or location"></label>
+        <label><span class="sr-only">Filter by level</span><select id="level"><option value="">All levels</option><option>National</option><option>State</option><option>District</option><option>Local</option></select></label>
+        <label><span class="sr-only">Filter by state or union territory</span><select id="state"><option value="">All states &amp; UTs</option></select></label>
+        <label><span class="sr-only">Sort profiles</span><select id="sort"><option value="featured">Featured first</option><option value="score">Highest example score</option><option value="name">Name A–Z</option></select></label>
+      </div>
+      <div class="results-bar"><p id="results-count" aria-live="polite"></p><span>EXAMPLE PROFILES <span class="tiny-star">✳</span></span></div>
+      <div id="profiles" class="profile-grid"></div>
+      <div id="empty" class="empty" hidden><span>✳</span><h3>No example profiles found.</h3><p>Try a different search or filter. This prototype does not yet have profiles for every location.</p><button class="text-button" id="reset">Clear all filters ↗</button></div>
+    </section>
+
+    <section class="how section-wrap" id="how-it-works">
+      <div class="how-intro"><div class="eyebrow"><span class="eyebrow-line"></span> THE IDEA BEHIND LOKSCORE</div><h2>Small voices.<br><em>Big picture.</em></h2><p>A simple starting point for more thoughtful civic participation.</p></div>
+      <div class="steps"><div><span>01 / DISCOVER</span><h3>Find a leader</h3><p>Explore example profiles across different levels of government.</p></div><div><span>02 / REFLECT</span><h3>Consider the work</h3><p>Think about accessibility, delivery, transparency and integrity.</p></div><div><span>03 / RATE</span><h3>Share your perspective</h3><p>Give a rating saved on this device. You can change it anytime.</p></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">L<span>·</span></span><span>lok<span>score</span></span></a><p>For a more informed, involved India.</p><span>MADE FOR THE CONVERSATION <span class="tiny-star">✳</span></span></footer>
+
+  <dialog id="rating-dialog" aria-labelledby="dialog-title">
+    <form id="rating-form">
+      <div class="dialog-top"><span class="eyebrow">YOUR PERSPECTIVE</span><button type="button" class="close" id="close-dialog" aria-label="Close">×</button></div>
+      <h2 id="dialog-title">Rate this leader</h2><p id="dialog-profile"></p>
+      <p class="dialog-note">This is a fictional profile. Your ratings are saved only in this browser, are not submitted publicly, and do not change the illustrative example score.</p>
+      <div id="rating-fields"></div>
+      <p id="form-error" class="error" role="alert"></p>
+      <button class="button button-dark submit" type="submit">Save my rating <span aria-hidden="true">↗</span></button>
+    </form>
+  </dialog>
+  <div id="announcement" class="sr-only" aria-live="polite"></div>
+</body>
+</html>
